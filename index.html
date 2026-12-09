@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERO Y NICO</title>
+
+    <!-- ⚠️ REVISAR: colores pedidos: cremita, bordó, verde, marrón y naranja (ver el menú y el Save The Date
+         que mandaron). Se cambian en style.css. -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="audiodiv">
+        <!-- Canción: "Motivos" - Abel Pintos (desde el principio).
+             ⚠️ REVISAR: conseguir el mp3 y subirlo con este nombre. -->
+        <audio id="myAudio" preload="auto">
+            <source src="./motivos-abelpintos.mp3" type="audio/mpeg">
+        </audio>
+        <div id="playPauseBtn" class="play">
+            <img src="./img/notamusical.png" alt="Icono de música">
+        </div>
+    </div>
+
+
+    <!-- ⚠️ REVISAR: la fecha del contador está en countdwon.js. Cambiarla al 20/03/2027 a las 17:00. -->
+    <p data-aos="fade-up" class="titulocontador">Faltan:</p>
+    <div class="contador">
+        <div class="bloque">
+            <div data-aos="fade-up" id="dias" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="horas" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="minutos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="segundos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+    <div class="datos-ubicacion">
+        <div>
+            <!-- ⚠️ CONSULTAR / POSIBLE EXTRA: piden reemplazar este ícono por un dibujo de la casita de la
+                 ceremonia (mandaron una ilustración del salón). Si lo hacés, adaptarla al estilo y guardarla
+                 como icono1.png. -->
+            <img data-aos="fade-down" src="./img-editable/icono1.png" alt="">
+        </div>
+        <div class="datos">
+            <div>
+                <p data-aos="fade-up">20 de marzo de 2027 <br> 17:00 Hs - La Celestina, Cardales <br>¡Rogamos puntualidad!</p>
+               
+                <a data-aos="fade-up" class="boton" target="_blank" href="https://www.google.com/maps/place/La+Celestina,+casa+de+campo/data=!4m2!3m1!1s0x0:0x166b01d65593c3fc">CÓMO LLEGAR</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="novios">
+        <!-- Diseño Relax: 2 fotos. ⚠️ REVISAR: no vinieron en este mensaje. Guardar la primera como fotos1.png. -->
+        <img src="./img-editable/fotos1.png" alt="">
+        <div class="icono2">
+            <img data-aos="fade-down" src="./img-editable/icono2.png" alt="">
+        </div>
+        <div class="icono3">
+            <img data-aos="fade-up" src="./img-editable/icono3.png" alt="">
+        </div>
+    </div>
+
+    <!-- ⚠️ CONSULTAR: los novios marcaron algunos momentos en negrita, pero la negrita no llegó en el texto.
+         Elegí 6 momentos (los que entran en la plantilla). El itinerario completo era:
+         17:00 llegada · 17:30 ceremonia · 18:00 recepción · 19:15 primera tanda de baile · 20:15 cena ·
+         21:30 segunda tanda · 22:30 brindis y mesa dulce · 23:30 última tanda · 00:45 última comida (pizza) ·
+         01:15 vuelta a casa. -->
+    <div class="timeline">
+        <p class="timeline-title">El gran día...</p>
+        <div class="iconos">
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/tulugar.png" alt="icono">
+                <p data-aos="fade-up">17:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Llegada</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/anillos.png" alt="icono">
+                <p data-aos="fade-up">17:30 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Ceremonia</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/copas.png" alt="icono">
+                <p data-aos="fade-up">18:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Recepción</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/cena.png" alt="icono">
+                <p data-aos="fade-up">20:15 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Cena</P>
+            </div>
+            <div class="iconos-block">
+                <!-- ⚠️ REVISAR ícono: uso fiesta.png para "brindis y mesa dulce". -->
+                <img data-aos="fade-up" src="./img-editable/fiesta.png" alt="icono">
+                <p data-aos="fade-up">22:30 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Brindis y mesa dulce</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/vueltaacasa.png" alt="icono">
+                <p data-aos="fade-up">01:15 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Vuelta a casa</P>
+            </div>
+        </div>
+    </div>
+
+    <div id="section2" class="accordion">
+        <h3 data-aos="fade-up">Antes de que nos consultes...</h3>
+
+   
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ LES REGALO?</button>
+            <div class="accordion-content">
+                <p>EL MEJOR REGALO ES QUE ESTÉS CON NOSOTROS, 🤍 PERO SI QUERÉS SUMAR UN MIMO A ESTA NUEVA ETAPA TE DEJAMOS NUESTROS DATOS</p>
+                <div class="gift-block">
+                    <p><b>CUENTA EN PESOS</b></p>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="0070335030004060775473">COPIAR CBU</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="veroynicoboda">COPIAR ALIAS</div>
+                    </div>
+                    <br>
+                    <p>Cuenta: 4060775-4 335-7</p>
+                    <br>
+                    <p><b>CUENTA EN DÓLARES</b></p>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="0070335031004050835795">COPIAR CBU</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="veroynicoboda.usd">COPIAR ALIAS</div>
+                    </div>
+                    <br>
+                    <p>Cuenta: 4050835-7 335-9</p>
+                    <br>
+                    <p>Banco Galicia <br> Titular de las cuentas: Nicolas Antonio Abugattas Chali</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO VOY AL EVENTO?</button>
+            <div class="accordion-content">
+                <p>LA CELESTINA TIENE ESTACIONAMIENTO PROPIO PARA DEJAR TU AUTO. 🚗</p>
+
+            </div>
+        </div>
+
+        <!-- Pregunta nueva: niños. Los novios pidieron consejo sobre cómo decirlo; este texto es una propuesta.
+             ⚠️ CONSULTAR con los novios. No menciona al sobrino a propósito (a él lo invitan directamente). -->
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿PUEDO IR CON CHICOS?</button>
+            <div class="accordion-content">
+                <p>¡LOS QUEREMOS MUCHO! PERO EL SALÓN SOLO PERMITE BEBÉS MENORES DE 3 AÑOS AL CUIDADO DE SUS PAPÁS, ASÍ QUE LA CELEBRACIÓN VA A SER PARA ADULTOS. ¡GRACIAS POR ENTENDER! 🥂</p>
+            </div>
+        </div>
+
+               <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿DÓNDE VIVIMOS EL MINUTO A MINUTO DE LA BODA?</button>
+            <div class="accordion-content">
+                <p>NO NOS QUEREMOS PERDER DE NADA, COMPARTI TUS FOTOS Y VIDEOS DE LA BODA, NO OLVIDES ETIQUETARNOS.</p>
+                <!-- ⚠️ CONSULTAR: no mandaron Instagram propio. ¿Dejamos @siquiero.arg? -->
+                   <br>  <a target="_blank" class="boton2" href="#">@SIQUIERO.ARG</a>
+       <br> <br>
+                <p>SUBÍ TODAS TUS FOTOS A NUESTRA CARPETA COMPARTIDA 📸</p>
+                <!-- ⚠️ REVISAR: falta el link del Drive. Como la invitación se abre desde el celular, sumo
+                     un botón además del QR. El QR guardarlo como qr-drive.png. -->
+               
+                <br> <a target="_blank" class="boton2" href="#">SUBIR FOTOS</a>
+                <br> <br>
+                <p>Y PARA TUS STORIES, USÁ NUESTRAS PLANTILLAS ✨</p>
+                <br> <a target="_blank" class="boton2" href="#">VER PLANTILLAS</a>
+                <br> <br>
+            </div>
+        </div>
+
+  
+  
+
+        <div class="icono4">
+            <img data-aos="fade-down" src="./img-editable/icono4.png" alt="">
+        </div>
+        <div class="icono5">
+            <img data-aos="fade-up" src="./img-editable/icono5.png" alt="">
+        </div>
+    </div>
+  <div class="dress-code">
+   <br><br>
+    <img src="./img-editable/dresscode.png" alt="">
+    <h3>Dress Code - Elegante Sport</h3>
+    
+    <p>🤍 ARREGLADO/A PERO CÓMODO/A: ELLOS, PANTALÓN DE VESTIR O CHINO Y CAMISA (EL SACO ES OPCIONAL Y LA CORBATA NO HACE FALTA). ELLAS, VESTIDO, CONJUNTO O MONO, CON CALZADO CÓMODO.</p>
+
+    <p><b>COLORES PROHIBIDOS</b></p>
+    <div class="colores-prohibidos">
+        <div class="color-x"><span class="circulo" style="background:#ffffff;"></span><small>BLANCO</small></div>
+        <div class="color-x"><span class="circulo" style="background:#e8d8bf;"></span><small>BEIGE</small></div>
+        <div class="color-x"><span class="circulo" style="background:#9fd3ee;"></span><small>CELESTE</small></div>
+        <div class="color-x"><span class="circulo" style="background:#5a3420;"></span><small>MARRÓN</small></div>
+    </div>
+
+<a class="boton2" target="_blank" href="#">VER INSPIRACIÓN</a><br><br></div>
+    <div class="forms">
+
+       <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbzxyzNUmi9obvWVFZugolo3wJsbQhlrBHTkFPIleiFN9dvt3Od-BLTUMitm8_jThsZ8/exec" class="formulario">
+
+            <label data-aos="fade-up" class="formtitle">Sólo faltas vos, Venis?</label>
+
+            <div class="radio-group">
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="sí" required />
+                <span>Sí</span>
+                </label>
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="no" />
+                <span>No</span>
+                </label>
+            </div>
+
+            <input type="text" name="NOMBRE" placeholder="Nombre" required />
+            <input type="text" name="APELLIDO" placeholder="Apellido" required />
+
+            <select name="DIETA">
+                <option value="" disabled selected>¿Alguna dieta especial?</option>
+                <option value="Nada">Nada / Como de todo</option>
+                <option value="Vegetariano">Vegetariano</option>
+                <option value="Vegano">Vegano</option>
+                <option value="Celíaco">Celíaco</option>
+            </select>
+        
+            <textarea name="CANCION" placeholder="Recomendale una canción al DJ 🎶"></textarea> 
+            <textarea name="MENSAJE" placeholder="Dejale un mensaje a los novios 🤍"></textarea> 
+
+            <button type="submit" class="boton">ENVIAR</button>
+        </form>
+
+        <p data-aos="fade-up">RECORDÁ COMPLETAR UN FORMULARIO <br> POR CADA INVITADO ANTES DEL 01 DE FEBRERO.</p>
+    </div>
+
+    <div class="novios">
+        <!-- Segunda foto del diseño Relax: guardarla como fotos2.png. -->
+        <img src="./img-editable/fotos2.png" alt="">
+        <div class="icono6">
+            <img data-aos="fade-up" src="./img-editable/icono6.png" alt="">
+        </div>
+    </div>
+
+    <div class="end">
+        <img data-aos="fade-up" src="./img-editable/manosanillos.png" alt="">
+        <h2 data-aos="fade-up">Vero &amp; Nico</h2>
+        <p data-aos="fade-down">Te esperamos</p>
+    </div>
+
+    <footer>
+        <div class="contenido">
+            <div>
+                <img src="./img/logosiquiero.png" alt="icono si quiero">
+                <p>Hecho con &hearts; <br>
+                &#169; <b>Si,quiero!</b> - invitaciones inteligentes.
+                <br> Todos los derechos reservados.</p>
+            </div>
+            <div class="contenido-list">
+                <ul>
+                    <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                    <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Verificar: el nombre de archivo abajo tiene "countdwon" — si el archivo real
+         se llama "countdown.js" el contador no va a cargar. -->
+    <script src="./countdwon.js"></script>
+    <script src="./reproductor.js"></script>
+    <script src="./form.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelement-and-player.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init();
+
+            // Reproduce el audio apenas la persona hace el primer scroll
+            var audio = document.getElementById('myAudio');
+            function playOnScroll() {
+                audio.play().catch(function (e) {
+                    console.warn('El navegador bloqueó la reproducción automática', e);
+                });
+                document.removeEventListener('scroll', playOnScroll);
+            }
+            document.addEventListener('scroll', playOnScroll);
+
+            // Acordeón de preguntas frecuentes (uno abierto a la vez)
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
+                    var item = header.parentElement;
+                    var yaEstabaActivo = item.classList.contains('active');
+                    headers.forEach(function (otroHeader) {
+                        otroHeader.parentElement.classList.remove('active');
+                    });
+                    if (!yaEstabaActivo) item.classList.add('active');
+                });
+            });
+
+            // Copiar CBU / alias al portapapeles
+            document.querySelectorAll('[data-copy]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    copiarAlPortapapeles(el.getAttribute('data-copy'));
+                });
+            });
+        });
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(texto)
+                    .then(function () { alert('Copiaste "' + texto + '" a tu portapapeles'); })
+                    .catch(function () { copiarAlPortapapeleFallback(texto); });
+            } else {
+                copiarAlPortapapeleFallback(texto);
+            }
+        }
+
+        function copiarAlPortapapeleFallback(texto) {
+            var tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = texto;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('Copiaste "' + texto + '" a tu portapapeles');
+        }
+    </script>
+
+</body>
+</html>
